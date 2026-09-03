@@ -16,6 +16,6 @@
   },
   "devDependencies": {
     "mocha": "8.4.0",
-    "chai": "4.3.0"
+    "chai": "6.2.2"
   }
 }
