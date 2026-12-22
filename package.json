@@ -15,7 +15,7 @@
     "axios": "0.21.1"
   },
   "devDependencies": {
-    "mocha": "8.4.0",
+    "mocha": "11.8.0",
     "chai": "4.3.0"
   }
 }
